@@ -28,13 +28,6 @@
     "url": "https://substack.com/@koyamaswc"
   },
   {
-    "icon": "fa-music",
-    "iconType": "solid",
-    "label": "Neural Sync (BGM)",
-    "sub": "AIと作る作業用BGM。毎月2枚配信",
-    "url": "https://neuralsync-music.pages.dev/"
-  },
-  {
     "icon": "fa-x-twitter",
     "iconType": "brands",
     "label": "X (旧Twitter)",
